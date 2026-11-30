@@ -1,5 +1,7 @@
 # eBay-Style Marketplace Database
 
+![E-R Model](diagrams/er_model.png)
+
 ST207 (Databases) Assessment 1, LSE, Autumn 2026.
 
 The brief was to design and build an e-commerce database: E-R model, relational model, DDL, data loading, three SQL use cases and two triggers.
