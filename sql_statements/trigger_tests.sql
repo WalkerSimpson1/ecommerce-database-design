@@ -1,4 +1,4 @@
--- Run after 68648_question_6_triggers.sql, one test at a time (Execute current line, Shift+F5), screenshotting each result.
+-- Run after stock_and_bid_triggers.sql, one test at a time (Execute current line, Shift+F5), screenshotting each result.
 -- Run the tests in order: some pass tests change stock that later tests rely on.
 -- Use a copy of the database, or press Revert Changes afterwards, so the test orders and bids aren't kept.
 -- All test times are 2026-11-06 18:00:00, the "now" of my generated data, so the results don't depend on when this is run.
